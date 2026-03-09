@@ -21,8 +21,6 @@ header {
     width: 300px;
     box-sizing: border-box;
     background-color: rgb(232, 236, 239);
-    
-    
 }
 
 .header-center {
@@ -30,8 +28,6 @@ header {
     font-weight: bold;
     font-size: 54px;
     text-align: center;
-   
-
 }
 
 /* Navigation container for the four boxes */
@@ -39,9 +35,8 @@ nav {
     margin: 40px 0;
     display: flex;
     justify-content: center;
-    gap: 30px 60px; /* horizontal and vertical gaps */
+    gap: 30px 60px;
     flex-wrap: wrap;
-    
 }
 
 /* Individual nav item styles */
@@ -53,20 +48,22 @@ nav div {
     user-select: none;
     background-color: rgb(208, 255, 127);
 }
+
 .menu-button {
-      display: inline-block;
-      padding: 10px 20px;
-      background-color: #0683f1; /* Blue button */
-      color: white;
-      text-decoration: none;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-      font-size: 16px;
-    }
-    .menu-button:hover {
-      background-color: #0056b3; /* Darker on hover */
-    }
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0683f1;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.menu-button:hover {
+    background-color: #0056b3;
+}
 
 /* Footer styles */
 footer {
@@ -75,4 +72,49 @@ footer {
     font-size: 16px;
     margin-top: 40px;
     background-color: coral;
+}
+
+
+/* ================= MOBILE VIEW ================= */
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-left,
+    .header-right {
+        width: 90%;
+        margin: 5px 0;
+        border-width: 5px;
+    }
+
+    .header-center {
+        font-size: 28px;
+        margin: 10px 0;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        margin: 20px;
+    }
+
+    nav div {
+        width: 90%;
+        margin: auto;
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .menu-button {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 10px;
+    }
 }
